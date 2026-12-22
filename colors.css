@@ -1,0 +1,84 @@
+/* ===== Цвета в стиле Minecraft. Всё меняется тут ===== */
+
+:root {
+    /* --- фон страницы: dirt.png + затемнение поверх --- */
+    --dirt-dim: rgba(0, 0, 0, 0.62);
+    --dirt-dim-header: rgba(0, 0, 0, 0.8);
+    --dirt-size: 64px;
+
+    /* --- панели (тёмная тема) --- */
+    --panel-face: #262626;
+    --panel-hl: #4d4d4d;
+    --panel-sh: #101010;
+    --panel-line: #000000;
+
+    /* --- «слоты» внутри панелей (вдавленные) --- */
+    --slot-face: rgba(0, 0, 0, 0.45);
+    --slot-tl: #0b0b0b;
+    --slot-br: #4d4d4d;
+
+    --text-main: #ffffff;
+    --text-body: #dcdcdc;
+    --text-muted: #a0a0a0;
+    --on-dark: #ffffff;
+
+    /* --- цвета майнкрафта --- */
+    --mc-grass: #55ff55;
+    --mc-gold: #ffaa00;
+    --mc-aqua: #55ffff;
+    --mc-red: #ff5555;
+    --mc-purple: #aa55ff;
+    --link-color: #55ffff;
+    --ip-color: #55ff55;
+    --code-text: #55ff55;
+
+    /* --- КНОПКИ (одинаковые в обеих темах) --- */
+    --btn-line: #000000;
+    --btn-text: #e0e0e0;
+    --btn-text-shadow: #3f3f3f;
+
+    /* обычная */
+    --btn-face: #6f6f6f;
+    --btn-hl: #a5a5a5;
+    --btn-sh: #3d3d3d;
+
+    /* при наведении */
+    --btn-hover-face: #6b78b8;
+    --btn-hover-hl: #a3b0ee;
+    --btn-hover-sh: #38426f;
+    --btn-hover-text: #ffffa0;
+    --btn-hover-text-shadow: #3f3f28;
+
+    /* выбрана (такая же как hover, но зелёная) */
+    --btn-sel-face: #3f9a3f;
+    --btn-sel-hl: #7fe07f;
+    --btn-sel-sh: #1c551c;
+    --btn-sel-text: #ffffa0;
+}
+
+html.light-theme {
+    --dirt-dim: rgba(0, 0, 0, 0.38);
+
+    /* светлая панель как инвентарь в майне */
+    --panel-face: #c6c6c6;
+    --panel-hl: #ffffff;
+    --panel-sh: #555555;
+    --panel-line: #000000;
+
+    --slot-face: #8b8b8b;
+    --slot-tl: #373737;
+    --slot-br: #ffffff;
+
+    --text-main: #202020;
+    --text-body: #303030;
+    --text-muted: #555555;
+
+    --mc-grass: #00aa00;
+    --mc-gold: #aa5500;
+    --mc-aqua: #007a7a;
+    --mc-red: #aa0000;
+    --mc-purple: #8a00aa;
+    --link-color: #0000aa;
+    --ip-color: #006600;
+    --code-text: #006600;
+}
